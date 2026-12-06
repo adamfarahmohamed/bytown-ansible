@@ -1,0 +1,3 @@
+Q1: Idempotent means running something again makes no changes, which was shown by changed=0 on the second run.
+Q2: Ping failed because Python was not installed on the servers.
+Q3: The handler did not run because the template did not change.
